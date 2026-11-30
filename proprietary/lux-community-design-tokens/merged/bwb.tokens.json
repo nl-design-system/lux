@@ -9463,30 +9463,32 @@
           "$type": "dimension",
           "$value": "4.5rem"
         },
-        "default": {
-          "$type": "color",
-          "$value": "{rhc.color.lintblauw.500}"
-        },
-        "alternative": {
-          "$extensions": {
-            "studio.tokens": {
-              "modify": {
-                "space": "lch",
-                "type": "darken",
-                "value": "0.15"
-              }
-            }
+        "background-color": {
+          "default": {
+            "$type": "color",
+            "$value": "{rhc.color.lintblauw.500}"
           },
-          "$type": "color",
-          "$value": "{rhc.color.violet.500}"
-        },
-        "shadow": {
-          "$type": "color",
-          "$value": "{rhc.color.cool-grey.700}"
-        },
-        "alternative-shadow": {
-          "$type": "color",
-          "$value": "{rhc.color.paars.400}"
+          "alternative": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "space": "lch",
+                  "type": "darken",
+                  "value": "0.15"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{rhc.color.violet.500}"
+          },
+          "shadow": {
+            "$type": "color",
+            "$value": "{rhc.color.cool-grey.700}"
+          },
+          "alternative-shadow": {
+            "$type": "color",
+            "$value": "{rhc.color.paars.400}"
+          }
         },
         "nav-item": {
           "border-radius": {
