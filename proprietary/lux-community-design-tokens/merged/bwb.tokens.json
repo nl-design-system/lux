@@ -11753,7 +11753,7 @@
           },
           "link": {
             "$type": "color",
-            "$value": "{rhc.color.donkerblauw.500}"
+            "$value": "{rhc.color.hemelblauw.300}"
           },
           "on-dark-color": {
             "$type": "color",
