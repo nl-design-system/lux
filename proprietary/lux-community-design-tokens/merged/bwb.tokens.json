@@ -10802,7 +10802,7 @@
         "breakpoints": {
           "handheld": {
             "$type": "dimension",
-            "$value": "786px"
+            "$value": "768px"
           },
           "desktop": {
             "$type": "dimension",
@@ -10819,19 +10819,19 @@
         },
         "backdrop": {
           "z-index": {
-            "$type": "dimension",
+            "$type": "number",
             "$value": "500"
           }
         },
         "dialog": {
           "z-index": {
-            "$type": "dimension",
+            "$type": "number",
             "$value": "1000"
           }
         },
         "floating-button-bar": {
           "z-index": {
-            "$type": "dimension",
+            "$type": "number",
             "$value": "50"
           }
         },
@@ -10841,7 +10841,7 @@
             "$value": "{expert-user.color.surface.primary}"
           },
           "z-index": {
-            "$type": "dimension",
+            "$type": "number",
             "$value": "100"
           }
         },
@@ -10864,7 +10864,7 @@
           },
           "page-chrome": {
             "z-index": {
-              "$type": "dimension",
+              "$type": "number",
               "$value": "40"
             },
             "breadcrumb": {
@@ -10897,13 +10897,13 @@
             },
             "detail-header": {
               "z-index": {
-                "$type": "dimension",
+                "$type": "number",
                 "$value": "30"
               }
             },
             "data-header": {
               "z-index": {
-                "$type": "dimension",
+                "$type": "number",
                 "$value": "30"
               }
             }
@@ -10916,7 +10916,7 @@
           },
           "handheld": {
             "z-index": {
-              "$type": "dimension",
+              "$type": "number",
               "$value": "90"
             }
           }
@@ -11564,6 +11564,12 @@
             "$type": "color",
             "$value": "{expert-user.color.content.hover}"
           }
+        }
+      },
+      "drawer": {
+        "z-index": {
+          "$type": "number",
+          "$value": "1"
         }
       },
       "form-field-description": {
