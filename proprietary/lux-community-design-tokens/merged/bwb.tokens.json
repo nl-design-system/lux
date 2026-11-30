@@ -9181,7 +9181,7 @@
           "neutral": {
             "icon": {
               "$type": "color",
-              "$value": "{rhc.color.cool-grey.500}"
+              "$value": "{rhc.color.cool-grey.300}"
             },
             "active": {
               "$type": "color",
@@ -9193,7 +9193,7 @@
             },
             "on-dark": {
               "$type": "color",
-              "$value": "{rhc.color.cool-grey.500}"
+              "$value": "{rhc.color.cool-grey.300}"
             },
             "subtle": {
               "$type": "color",
@@ -9239,11 +9239,11 @@
           "warning": {
             "icon": {
               "$type": "color",
-              "$value": "{rhc.color.bruin.500}"
+              "$value": "{rhc.color.bruin.300}"
             },
             "active": {
               "$type": "color",
-              "$value": "{rhc.color.donkergeel.500}"
+              "$value": "{rhc.color.donkergeel.300}"
             },
             "default": {
               "$type": "color",
@@ -9554,7 +9554,7 @@
         "background-color": {
           "default": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.500}"
+            "$value": "{rhc.color.lintblauw.300}"
           },
           "alternative": {
             "$extensions": {
@@ -9567,7 +9567,7 @@
               }
             },
             "$type": "color",
-            "$value": "{rhc.color.violet.500}"
+            "$value": "{rhc.color.violet.300}"
           },
           "shadow": {
             "$type": "color",
@@ -9575,7 +9575,7 @@
           },
           "alternative-shadow": {
             "$type": "color",
-            "$value": "{rhc.color.paars.600}"
+            "$value": "{rhc.color.paars.300}"
           }
         },
         "nav-item": {
@@ -9644,7 +9644,7 @@
       "highlight": {
         "background-color": {
           "$type": "color",
-          "$value": "{rhc.color.violet.500}"
+          "$value": "{rhc.color.violet.300}"
         },
         "border-color": {
           "$type": "color",
@@ -9904,13 +9904,13 @@
                   }
                 },
                 "$type": "color",
-                "$value": "{rhc.color.cool-grey.500}"
+                "$value": "{rhc.color.cool-grey.300}"
               }
             },
             "doing": {
               "background-color": {
                 "$type": "color",
-                "$value": "{rhc.color.primary.500}"
+                "$value": "{rhc.color.primary.300}"
               },
               "border-color": {
                 "$type": "color",
@@ -9941,7 +9941,7 @@
                   }
                 },
                 "$type": "color",
-                "$value": "{rhc.color.cool-grey.500}"
+                "$value": "{rhc.color.cool-grey.300}"
               },
               "border-style": {
                 "$type": "other",
@@ -9977,7 +9977,7 @@
           },
           "border-color": {
             "$type": "color",
-            "$value": "{rhc.color.primary.500}"
+            "$value": "{rhc.color.primary.300}"
           },
           "border-radius": {
             "$type": "dimension",
@@ -9989,7 +9989,7 @@
           },
           "color": {
             "$type": "color",
-            "$value": "{rhc.color.primary.500}"
+            "$value": "{rhc.color.primary.300}"
           },
           "font-family": {
             "$type": "fontFamilies",
@@ -10066,7 +10066,7 @@
             },
             "border-color": {
               "$type": "color",
-              "$value": "{rhc.color.primary.500}",
+              "$value": "{rhc.color.primary.300}",
               "$extensions": {
                 "studio.tokens": {
                   "modify": {
@@ -10079,7 +10079,7 @@
             },
             "color": {
               "$type": "color",
-              "$value": "{rhc.color.primary.500}",
+              "$value": "{rhc.color.primary.300}",
               "$extensions": {
                 "studio.tokens": {
                   "modify": {
@@ -10094,7 +10094,7 @@
           "selected": {
             "background-color": {
               "$type": "color",
-              "$value": "{rhc.color.primary.500}"
+              "$value": "{rhc.color.primary.300}"
             },
             "border-color": {
               "$type": "color",
@@ -10119,7 +10119,7 @@
             "pressed": {
               "background-color": {
                 "$type": "color",
-                "$value": "{rhc.color.primary.500}",
+                "$value": "{rhc.color.primary.300}",
                 "$extensions": {
                   "studio.tokens": {
                     "modify": {
@@ -10572,7 +10572,7 @@
         "bar": {
           "border-block-end-color": {
             "$type": "color",
-            "$value": "{rhc.color.primary.500}"
+            "$value": "{rhc.color.primary.300}"
           },
           "border-block-end-width": {
             "$type": "dimension",
@@ -10590,7 +10590,7 @@
         "tab-item": {
           "color": {
             "$type": "color",
-            "$value": "{rhc.color.primary.500}"
+            "$value": "{rhc.color.primary.300}"
           },
           "border-block-end-color": {
             "$type": "color",
@@ -10631,7 +10631,7 @@
             },
             "border-block-end-color": {
               "$type": "color",
-              "$value": "{rhc.color.primary.500}"
+              "$value": "{rhc.color.primary.300}"
             },
             "border-block-end-width": {
               "$type": "dimension",
@@ -10641,7 +10641,7 @@
           "selected": {
             "border-block-end-color": {
               "$type": "color",
-              "$value": "{rhc.color.primary.500}"
+              "$value": "{rhc.color.primary.300}"
             },
             "border-block-end-width": {
               "$type": "dimension",
@@ -10656,7 +10656,7 @@
               },
               "border-color": {
                 "$type": "color",
-                "$value": "{rhc.color.primary.500}"
+                "$value": "{rhc.color.primary.300}"
               },
               "border-inline-start-width": {
                 "$type": "dimension",
@@ -10682,7 +10682,7 @@
               },
               "border-color": {
                 "$type": "color",
-                "$value": "{rhc.color.primary.500}"
+                "$value": "{rhc.color.primary.300}"
               },
               "border-inline-start-width": {
                 "$type": "dimension",
@@ -11094,7 +11094,7 @@
             "default": {
               "border-color": {
                 "$type": "color",
-                "$value": "{rhc.color.bruin.500}"
+                "$value": "{rhc.color.bruin.300}"
               }
             },
             "subtle": {
@@ -11222,7 +11222,7 @@
         "passive": {
           "icon": {
             "$type": "color",
-            "$value": "{rhc.color.cool-grey.500}"
+            "$value": "{rhc.color.cool-grey.300}"
           },
           "positive": {
             "background-color": {
@@ -11581,7 +11581,7 @@
             },
             "border-color": {
               "$type": "color",
-              "$value": "{rhc.color.primary.500}"
+              "$value": "{rhc.color.primary.300}"
             }
           },
           "hover": {
@@ -11774,7 +11774,7 @@
               }
             },
             "$type": "color",
-            "$value": "{rhc.color.cool-grey.500}"
+            "$value": "{rhc.color.cool-grey.300}"
           }
         },
         "negative": {
@@ -11826,7 +11826,7 @@
         "border": {
           "default": {
             "$type": "color",
-            "$value": "{rhc.color.cool-grey.500}"
+            "$value": "{rhc.color.cool-grey.300}"
           },
           "subtle": {
             "$type": "color",
@@ -11844,7 +11844,7 @@
         "info": {
           "default": {
             "$type": "color",
-            "$value": "{rhc.color.hemelblauw.500}"
+            "$value": "{rhc.color.hemelblauw.300}"
           },
           "subtle": {
             "$type": "color",
@@ -11854,7 +11854,7 @@
         "warning": {
           "default": {
             "$type": "color",
-            "$value": "{rhc.color.donkergeel.500}"
+            "$value": "{rhc.color.donkergeel.300}"
           },
           "subtle": {
             "$type": "color",
@@ -11884,7 +11884,7 @@
           },
           "500": {
             "$type": "color",
-            "$value": "{rhc.color.lintblauw.500}"
+            "$value": "{rhc.color.lintblauw.300}"
           },
           "hover": {
             "$type": "color",
