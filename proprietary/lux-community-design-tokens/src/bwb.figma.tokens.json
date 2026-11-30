@@ -2180,10 +2180,6 @@
           }
         },
         "header": {
-          "background-color": {
-            "$type": "color",
-            "$value": "{expert-user.color.surface.primary}"
-          },
           "z-index": {
             "$type": "number",
             "$value": "100"
