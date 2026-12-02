@@ -11751,13 +11751,13 @@
         "negative": {
           "default": {
             "$type": "color",
-            "$value": "{rhc.color.rood.600}"
+            "$value": "{rhc.color.foreground.negative}"
           }
         },
         "positive": {
           "default": {
             "$type": "color",
-            "$value": "{rhc.color.groen.600}"
+            "$value": "{rhc.color.foreground.positive}"
           }
         }
       },
