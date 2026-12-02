@@ -9599,7 +9599,7 @@
       "highlight": {
         "background-color": {
           "$type": "color",
-          "$value": "{rhc.color.violet.500}"
+          "$value": "{basis.color.highlight.bg-default}"
         },
         "border-color": {
           "$type": "color",
@@ -11242,6 +11242,16 @@
     }
   },
   "overrides/expert-user": {
+    "basis": {
+      "color": {
+        "highlight": {
+          "bg-default": {
+            "$type": "color",
+            "$value": "{rhc.color.violet.50}"
+          }
+        }
+      }
+    },
     "nl": {
       "heading": {
         "level-1": {
