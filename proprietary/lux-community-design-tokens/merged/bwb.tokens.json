@@ -10660,6 +10660,10 @@
           "$type": "color",
           "$value": "{rhc.color.cool-grey.600}"
         },
+        "color": {
+          "$type": "color",
+          "$value": "{rhc.color.foreground.on-dark-color}"
+        },
         "border-radius": {
           "$type": "dimension",
           "$value": "{rhc.border-radius.sm}"
