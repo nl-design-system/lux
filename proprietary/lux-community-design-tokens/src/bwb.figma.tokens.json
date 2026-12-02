@@ -2639,6 +2639,10 @@
     "utrecht": {
       "accordion": {
         "button": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{rhc.color.bg-document}"
+          },
           "active": {
             "background-color": {
               "$type": "color",
