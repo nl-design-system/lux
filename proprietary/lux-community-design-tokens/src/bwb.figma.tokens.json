@@ -2466,7 +2466,7 @@
             },
             "color": {
               "$type": "color",
-              "$value": "#285E08"
+              "$value": "{rhc.color.foreground.positive}"
             }
           }
         },
@@ -2494,7 +2494,7 @@
             },
             "color": {
               "$type": "color",
-              "$value": "#285E08"
+              "$value": "{rhc.color.foreground.positive}"
             }
           },
           "editors": {
