@@ -3061,7 +3061,7 @@
         },
         "focus": {
           "border-width": {
-            "$type": "color",
+            "$type": "dimension",
             "$value": "{rhc.border-width.sm}"
           }
         }
