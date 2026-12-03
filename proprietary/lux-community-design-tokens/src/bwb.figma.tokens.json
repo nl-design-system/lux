@@ -1142,6 +1142,28 @@
             "$type": "dimension",
             "$value": "{rhc.space.800}"
           }
+        },
+        "invalid": {
+          "button": {
+            "hover": {
+              "background-color": {
+                "$type": "color",
+                "$value": "{expert-user.color.status.negative.default}"
+              }
+            },
+            "active": {
+              "background-color": {
+                "$type": "color",
+                "$value": "{expert-user.color.status.negative.active}"
+              }
+            },
+            "focus": {
+              "background-color": {
+                "$type": "color",
+                "$value": "{expert-user.color.status.negative.default}"
+              }
+            }
+          }
         }
       }
     }
