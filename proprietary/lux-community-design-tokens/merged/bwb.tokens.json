@@ -9748,6 +9748,15 @@
           "$value": "{rhc.color.semi-transparent.white.60}"
         },
         "notification": {
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "space": "lch",
+                "type": "lighten",
+                "value": "0.15"
+              }
+            }
+          },
           "$type": "color",
           "$value": "{rhc.color.warning.default}"
         }
