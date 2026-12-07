@@ -8503,6 +8503,7 @@
         "templates/layout-app": "enabled",
         "templates/layout-detail": "enabled",
         "templates/layout-search": "enabled",
+        "local-components-bwb/bwb-form-edit-markings": "enabled",
         "local-components-bwb/bwb-object-path": "enabled",
         "local-components-bwb/bwb-regelinggegevens": "enabled",
         "local-components-bwb/bwb-status-tag": "enabled",
@@ -8652,6 +8653,7 @@
       "local-components-bwb/bwb-status-tag",
       "local-components-bwb/bwb-task-overview",
       "local-components-bwb/bwb-revision-overview",
+      "local-components-bwb/bwb-form-edit-markings",
       "overrides/expert-user"
     ]
   },
@@ -11271,6 +11273,42 @@
           "padding-inline": {
             "$type": "dimension",
             "$value": "{rhc.space.200}"
+          }
+        }
+      }
+    }
+  },
+  "local-components-bwb/bwb-form-edit-markings": {
+    "bwb": {
+      "bwb-form-edit-markings": {
+        "card": {
+          "padding-block-start": {
+            "$type": "dimension",
+            "$value": "{rhc.space.200}"
+          },
+          "padding-inline-end": {
+            "$type": "dimension",
+            "$value": "{rhc.space.200}"
+          },
+          "padding-block-end": {
+            "$type": "dimension",
+            "$value": "{rhc.space.200}"
+          },
+          "padding-inline-start": {
+            "$type": "dimension",
+            "$value": "{rhc.space.200}"
+          }
+        },
+        "edit-form": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{expert-user.color.surface.secondary}"
+          }
+        },
+        "marking": {
+          "width": {
+            "$type": "dimension",
+            "$value": "{rhc.space.2400}"
           }
         }
       }
