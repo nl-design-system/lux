@@ -8648,12 +8648,12 @@
       "templates/layout-app",
       "templates/layout-detail",
       "templates/layout-search",
+      "local-components-bwb/bwb-form-edit-markings",
       "local-components-bwb/bwb-object-path",
       "local-components-bwb/bwb-regelinggegevens",
+      "local-components-bwb/bwb-revision-overview",
       "local-components-bwb/bwb-status-tag",
       "local-components-bwb/bwb-task-overview",
-      "local-components-bwb/bwb-revision-overview",
-      "local-components-bwb/bwb-form-edit-markings",
       "overrides/expert-user"
     ]
   },
@@ -11016,6 +11016,42 @@
       }
     }
   },
+  "local-components-bwb/bwb-form-edit-markings": {
+    "bwb": {
+      "bwb-form-edit-markings": {
+        "card": {
+          "padding-block-start": {
+            "$type": "dimension",
+            "$value": "{rhc.space.200}"
+          },
+          "padding-inline-end": {
+            "$type": "dimension",
+            "$value": "{rhc.space.200}"
+          },
+          "padding-block-end": {
+            "$type": "dimension",
+            "$value": "{rhc.space.200}"
+          },
+          "padding-inline-start": {
+            "$type": "dimension",
+            "$value": "{rhc.space.200}"
+          }
+        },
+        "edit-form": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{expert-user.color.surface.secondary}"
+          }
+        },
+        "marking": {
+          "width": {
+            "$type": "dimension",
+            "$value": "{rhc.space.2400}"
+          }
+        }
+      }
+    }
+  },
   "local-components-bwb/bwb-object-path": {
     "bwb": {
       "bwb-object-path": {
@@ -11057,6 +11093,18 @@
           "max-height": {
             "$type": "dimension",
             "$value": "4.5 * 1rem"
+          }
+        }
+      }
+    }
+  },
+  "local-components-bwb/bwb-revision-overview": {
+    "bwb": {
+      "bwb-revision-overview": {
+        "status-cell": {
+          "padding-inline": {
+            "$type": "dimension",
+            "$value": "{rhc.space.200}"
           }
         }
       }
@@ -11261,54 +11309,6 @@
           "padding-inline": {
             "$type": "dimension",
             "$value": "{rhc.space.200}"
-          }
-        }
-      }
-    }
-  },
-  "local-components-bwb/bwb-revision-overview": {
-    "bwb": {
-      "bwb-revision-overview": {
-        "status-cell": {
-          "padding-inline": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
-          }
-        }
-      }
-    }
-  },
-  "local-components-bwb/bwb-form-edit-markings": {
-    "bwb": {
-      "bwb-form-edit-markings": {
-        "card": {
-          "padding-block-start": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
-          },
-          "padding-inline-end": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
-          },
-          "padding-block-end": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
-          },
-          "padding-inline-start": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
-          }
-        },
-        "edit-form": {
-          "background-color": {
-            "$type": "color",
-            "$value": "{expert-user.color.surface.secondary}"
-          }
-        },
-        "marking": {
-          "width": {
-            "$type": "dimension",
-            "$value": "{rhc.space.2400}"
           }
         }
       }
