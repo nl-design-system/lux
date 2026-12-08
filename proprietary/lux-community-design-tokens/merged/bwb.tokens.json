@@ -9798,7 +9798,7 @@
         },
         "padding-block-end": {
           "$type": "dimension",
-          "$value": "{rhc.space.200}"
+          "$value": "{rhc.space.300}"
         },
         "padding-inline-start": {
           "$type": "dimension",
