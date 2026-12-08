@@ -10509,7 +10509,7 @@
         "header": {
           "background-color": {
             "$type": "color",
-            "$value": "{rhc.color.cool-grey.50}"
+            "$value": "{expert-user.color.surface.secondary}"
           },
           "height": {
             "$description": "For figma only",
@@ -11387,7 +11387,7 @@
         "button": {
           "background-color": {
             "$type": "color",
-            "$value": "{rhc.color.bg-document}"
+            "$value": "{expert-user.color.surface.secondary}"
           },
           "active": {
             "background-color": {
