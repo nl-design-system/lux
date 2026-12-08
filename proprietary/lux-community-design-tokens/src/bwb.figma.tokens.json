@@ -210,6 +210,10 @@
             "15": {
               "$type": "color",
               "$value": "rgba(0,0,0,0.15)"
+            },
+            "50": {
+              "$type": "color",
+              "$value": "rgba(0,0,0,0.5)"
             }
           },
           "white": {
@@ -2663,6 +2667,19 @@
           "bg-default": {
             "$type": "color",
             "$value": "{rhc.color.violet.50}"
+          }
+        }
+      },
+      "box-shadow": {
+        "md": {
+          "$type": "boxShadow",
+          "$value": {
+            "x": "0",
+            "y": "8",
+            "blur": "16",
+            "spread": "0",
+            "color": "{rhc.color.semi-transparent.black.50}",
+            "type": "dropShadow"
           }
         }
       }
