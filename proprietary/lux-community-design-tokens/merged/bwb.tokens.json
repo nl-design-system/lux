@@ -11755,16 +11755,6 @@
           "$value": "1"
         }
       },
-      "form-field-description": {
-        "margin-block-end": {
-          "$type": "dimension",
-          "$value": "{rhc.space.50}"
-        },
-        "margin-block-start": {
-          "$type": "dimension",
-          "$value": "0"
-        }
-      },
       "form-field": {
         "label": {
           "margin-block-end": {
@@ -11779,6 +11769,22 @@
         "margin-block-start": {
           "$type": "dimension",
           "$value": "{rhc.space.50}"
+        }
+      },
+      "form-field-description": {
+        "margin-block-end": {
+          "$type": "dimension",
+          "$value": "{rhc.space.50}"
+        },
+        "margin-block-start": {
+          "$type": "dimension",
+          "$value": "0"
+        }
+      },
+      "form-field-error-message": {
+        "color": {
+          "$type": "color",
+          "$value": "{rhc.color.foreground.negative}"
         }
       },
       "radio-button": {
@@ -11861,7 +11867,7 @@
         "negative": {
           "default": {
             "$type": "color",
-            "$value": "{rhc.color.foreground.negative}"
+            "$value": "{rhc.color.rood.600}"
           }
         },
         "positive": {
