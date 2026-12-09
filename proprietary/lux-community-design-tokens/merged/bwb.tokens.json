@@ -9243,7 +9243,7 @@
             "$type": "color",
             "$value": "{rhc.color.hemelblauw.50}"
           },
-          "preview": {
+          "alternative": {
             "$type": "color",
             "$value": "{rhc.color.lichtblauw.50}"
           },
@@ -9786,7 +9786,7 @@
       "preview": {
         "background-color": {
           "$type": "color",
-          "$value": "{expert-user.color.surface.preview}"
+          "$value": "{expert-user.color.surface.alternative}"
         },
         "max-height": {
           "$type": "dimension",
