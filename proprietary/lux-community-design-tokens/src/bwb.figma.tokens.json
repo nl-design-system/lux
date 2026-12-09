@@ -2682,6 +2682,12 @@
             "type": "dropShadow"
           }
         }
+      },
+      "focus": {
+        "outline-color": {
+          "$type": "color",
+          "$value": "{expert-user.color.content.accent}"
+        }
       }
     },
     "nl": {
