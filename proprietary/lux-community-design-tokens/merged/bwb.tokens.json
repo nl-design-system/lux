@@ -9430,30 +9430,72 @@
           "$type": "dimension",
           "$value": "{rhc.space.200}"
         },
-        "row-gap": {
-          "$type": "dimension",
-          "$value": "1px"
+        "content": {
+          "row-gap": {
+            "$type": "dimension",
+            "$value": "1px"
+          }
         },
         "header": {
           "background-color": {
             "$type": "color",
-            "$value": "{expert-user.color.surface.secondary}"
+            "$value": "{expert-user.color.surface.primary}"
           },
-          "padding-block-start": {
-            "$type": "dimension",
-            "$value": "{rhc.space.150}"
+          "button": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{expert-user.color.surface.secondary}"
+            },
+            "padding-block-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            },
+            "padding-inline-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            },
+            "padding-block-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            },
+            "padding-inline-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            }
           },
-          "padding-inline-end": {
+          "content": {
+            "padding-block-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            },
+            "padding-inline-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.200}"
+            },
+            "padding-block-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            },
+            "padding-inline-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.400}"
+            },
+            "title": {
+              "column-gap": {
+                "$type": "dimension",
+                "$value": "{rhc.space.200}"
+              }
+            }
+          }
+        },
+        "expanded": {
+          "border-bottom-right-radius": {
             "$type": "dimension",
-            "$value": "{rhc.space.200}"
+            "$value": "0"
           },
-          "padding-block-end": {
+          "border-bottom-left-radius": {
             "$type": "dimension",
-            "$value": "{rhc.space.150}"
-          },
-          "padding-inline-start": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
+            "$value": "0"
           }
         }
       }
