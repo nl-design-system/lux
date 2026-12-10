@@ -1888,6 +1888,12 @@
             "$description": "For figma only",
             "$type": "dimension",
             "$value": "11px"
+          },
+          "selection": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{expert-user.color.surface.secondary}"
+            }
           }
         },
         "header": {
