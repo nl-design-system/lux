@@ -9243,7 +9243,7 @@
             "$type": "color",
             "$value": "{rhc.color.hemelblauw.50}"
           },
-          "preview": {
+          "alternative": {
             "$type": "color",
             "$value": "{rhc.color.lichtblauw.50}"
           },
@@ -9430,30 +9430,72 @@
           "$type": "dimension",
           "$value": "{rhc.space.200}"
         },
-        "row-gap": {
-          "$type": "dimension",
-          "$value": "1px"
+        "content": {
+          "row-gap": {
+            "$type": "dimension",
+            "$value": "1px"
+          }
         },
         "header": {
           "background-color": {
             "$type": "color",
-            "$value": "{expert-user.color.surface.secondary}"
+            "$value": "{expert-user.color.surface.primary}"
           },
-          "padding-block-start": {
-            "$type": "dimension",
-            "$value": "{rhc.space.150}"
+          "button": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{expert-user.color.surface.secondary}"
+            },
+            "padding-block-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            },
+            "padding-inline-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            },
+            "padding-block-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            },
+            "padding-inline-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            }
           },
-          "padding-inline-end": {
+          "content": {
+            "padding-block-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            },
+            "padding-inline-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.200}"
+            },
+            "padding-block-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            },
+            "padding-inline-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.400}"
+            },
+            "title": {
+              "column-gap": {
+                "$type": "dimension",
+                "$value": "{rhc.space.200}"
+              }
+            }
+          }
+        },
+        "expanded": {
+          "border-bottom-right-radius": {
             "$type": "dimension",
-            "$value": "{rhc.space.200}"
+            "$value": "0"
           },
-          "padding-block-end": {
+          "border-bottom-left-radius": {
             "$type": "dimension",
-            "$value": "{rhc.space.150}"
-          },
-          "padding-inline-start": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
+            "$value": "0"
           }
         }
       }
@@ -9786,7 +9828,7 @@
       "preview": {
         "background-color": {
           "$type": "color",
-          "$value": "{expert-user.color.surface.preview}"
+          "$value": "{expert-user.color.surface.alternative}"
         },
         "max-height": {
           "$type": "dimension",
@@ -10504,12 +10546,18 @@
             "$description": "For figma only",
             "$type": "dimension",
             "$value": "11px"
+          },
+          "selection": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{expert-user.color.surface.secondary}"
+            }
           }
         },
         "header": {
           "background-color": {
             "$type": "color",
-            "$value": "{rhc.color.cool-grey.50}"
+            "$value": "{expert-user.color.surface.secondary}"
           },
           "height": {
             "$description": "For figma only",
@@ -11340,6 +11388,12 @@
             "type": "dropShadow"
           }
         }
+      },
+      "focus": {
+        "outline-color": {
+          "$type": "color",
+          "$value": "{expert-user.color.content.accent}"
+        }
       }
     },
     "nl": {
@@ -11387,7 +11441,7 @@
         "button": {
           "background-color": {
             "$type": "color",
-            "$value": "{rhc.color.bg-document}"
+            "$value": "{expert-user.color.surface.secondary}"
           },
           "active": {
             "background-color": {
@@ -11749,16 +11803,6 @@
           "$value": "1"
         }
       },
-      "form-field-description": {
-        "margin-block-end": {
-          "$type": "dimension",
-          "$value": "{rhc.space.50}"
-        },
-        "margin-block-start": {
-          "$type": "dimension",
-          "$value": "0"
-        }
-      },
       "form-field": {
         "label": {
           "margin-block-end": {
@@ -11773,6 +11817,22 @@
         "margin-block-start": {
           "$type": "dimension",
           "$value": "{rhc.space.50}"
+        }
+      },
+      "form-field-description": {
+        "margin-block-end": {
+          "$type": "dimension",
+          "$value": "{rhc.space.50}"
+        },
+        "margin-block-start": {
+          "$type": "dimension",
+          "$value": "0"
+        }
+      },
+      "form-field-error-message": {
+        "color": {
+          "$type": "color",
+          "$value": "{rhc.color.foreground.negative}"
         }
       },
       "radio-button": {
@@ -11855,7 +11915,7 @@
         "negative": {
           "default": {
             "$type": "color",
-            "$value": "{rhc.color.foreground.negative}"
+            "$value": "{rhc.color.rood.600}"
           }
         },
         "positive": {
