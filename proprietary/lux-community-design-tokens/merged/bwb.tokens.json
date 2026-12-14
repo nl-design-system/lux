@@ -8658,6 +8658,29 @@
     ]
   },
   "expert-user/_rhc-addition": {
+    "basis": {
+      "color": {
+        "highlight": {
+          "bg-default": {
+            "$type": "color",
+            "$value": "{rhc.color.violet.50}"
+          }
+        }
+      },
+      "box-shadow": {
+        "sm": {
+          "$type": "boxShadow",
+          "$value": {
+            "x": "0",
+            "y": "4",
+            "blur": "8",
+            "spread": "0",
+            "color": "{rhc.color.semi-transparent.black.15}",
+            "type": "dropShadow"
+          }
+        }
+      }
+    },
     "rhc": {
       "border-radius": {
         "lg": {
@@ -10744,6 +10767,10 @@
         "background-color": {
           "$type": "color",
           "$value": "{rhc.color.cool-grey.600}"
+        },
+        "box-shadow": {
+          "$type": "boxShadow",
+          "$value": "{basis.box-shadow.sm}"
         },
         "color": {
           "$type": "color",
