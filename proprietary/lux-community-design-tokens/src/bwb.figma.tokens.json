@@ -345,6 +345,11 @@
           "parent": "core/default",
           "$type": "dimension",
           "$value": "80 * 0.25rem"
+        },
+        "12000": {
+          "parent": "core/default",
+          "$type": "dimension",
+          "$value": "120 * 0.25rem"
         }
       },
       "text": {
@@ -2106,7 +2111,7 @@
         },
         "max-width": {
           "$type": "dimension",
-          "$value": "{rhc.space.8000}"
+          "$value": "{rhc.space.12000}"
         },
         "padding-block-start": {
           "$type": "dimension",
