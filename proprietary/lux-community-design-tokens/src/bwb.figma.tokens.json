@@ -1,5 +1,28 @@
 {
   "expert-user/_rhc-addition": {
+    "basis": {
+      "color": {
+        "highlight": {
+          "bg-default": {
+            "$type": "color",
+            "$value": "{rhc.color.violet.50}"
+          }
+        }
+      },
+      "box-shadow": {
+        "sm": {
+          "$type": "boxShadow",
+          "$value": {
+            "x": "0",
+            "y": "4",
+            "blur": "8",
+            "spread": "0",
+            "color": "{rhc.color.semi-transparent.black.15}",
+            "type": "dropShadow"
+          }
+        }
+      }
+    },
     "rhc": {
       "border-radius": {
         "lg": {
@@ -322,6 +345,11 @@
           "parent": "core/default",
           "$type": "dimension",
           "$value": "80 * 0.25rem"
+        },
+        "12000": {
+          "parent": "core/default",
+          "$type": "dimension",
+          "$value": "120 * 0.25rem"
         }
       },
       "text": {
@@ -585,7 +613,7 @@
             "$type": "color",
             "$value": "{rhc.color.hemelblauw.50}"
           },
-          "preview": {
+          "alternative": {
             "$type": "color",
             "$value": "{rhc.color.lichtblauw.50}"
           },
@@ -772,30 +800,72 @@
           "$type": "dimension",
           "$value": "{rhc.space.200}"
         },
-        "row-gap": {
-          "$type": "dimension",
-          "$value": "1px"
+        "content": {
+          "row-gap": {
+            "$type": "dimension",
+            "$value": "1px"
+          }
         },
         "header": {
           "background-color": {
             "$type": "color",
-            "$value": "{expert-user.color.surface.secondary}"
+            "$value": "{expert-user.color.surface.primary}"
           },
-          "padding-block-start": {
-            "$type": "dimension",
-            "$value": "{rhc.space.150}"
+          "button": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{expert-user.color.surface.secondary}"
+            },
+            "padding-block-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            },
+            "padding-inline-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            },
+            "padding-block-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            },
+            "padding-inline-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            }
           },
-          "padding-inline-end": {
+          "content": {
+            "padding-block-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            },
+            "padding-inline-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.200}"
+            },
+            "padding-block-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.150}"
+            },
+            "padding-inline-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.400}"
+            },
+            "title": {
+              "column-gap": {
+                "$type": "dimension",
+                "$value": "{rhc.space.200}"
+              }
+            }
+          }
+        },
+        "expanded": {
+          "border-bottom-right-radius": {
             "$type": "dimension",
-            "$value": "{rhc.space.200}"
+            "$value": "0"
           },
-          "padding-block-end": {
+          "border-bottom-left-radius": {
             "$type": "dimension",
-            "$value": "{rhc.space.150}"
-          },
-          "padding-inline-start": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
+            "$value": "0"
           }
         }
       }
@@ -1128,7 +1198,7 @@
       "preview": {
         "background-color": {
           "$type": "color",
-          "$value": "{expert-user.color.surface.preview}"
+          "$value": "{expert-user.color.surface.alternative}"
         },
         "max-height": {
           "$type": "dimension",
@@ -1220,17 +1290,8 @@
                 "$value": "transparent"
               },
               "border-color": {
-                "$extensions": {
-                  "studio.tokens": {
-                    "modify": {
-                      "space": "lch",
-                      "type": "darken",
-                      "value": "0.15"
-                    }
-                  }
-                },
                 "$type": "color",
-                "$value": "{rhc.color.cool-grey.500}"
+                "$value": "{rhc.color.border.default}"
               }
             },
             "doing": {
@@ -1257,17 +1318,8 @@
           "connector": {
             "todo": {
               "border-color": {
-                "$extensions": {
-                  "studio.tokens": {
-                    "modify": {
-                      "space": "lch",
-                      "type": "darken",
-                      "value": "0.15"
-                    }
-                  }
-                },
                 "$type": "color",
-                "$value": "{rhc.color.cool-grey.500}"
+                "$value": "{rhc.color.border.default}"
               },
               "border-style": {
                 "$type": "other",
@@ -1846,12 +1898,18 @@
             "$description": "For figma only",
             "$type": "dimension",
             "$value": "11px"
+          },
+          "selection": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{expert-user.color.surface.secondary}"
+            }
           }
         },
         "header": {
           "background-color": {
             "$type": "color",
-            "$value": "{rhc.color.cool-grey.50}"
+            "$value": "{expert-user.color.surface.secondary}"
           },
           "height": {
             "$description": "For figma only",
@@ -2039,6 +2097,10 @@
           "$type": "color",
           "$value": "{rhc.color.cool-grey.600}"
         },
+        "box-shadow": {
+          "$type": "boxShadow",
+          "$value": "{basis.box-shadow.sm}"
+        },
         "color": {
           "$type": "color",
           "$value": "{rhc.color.foreground.on-dark-color}"
@@ -2049,7 +2111,7 @@
         },
         "max-width": {
           "$type": "dimension",
-          "$value": "{rhc.space.8000}"
+          "$value": "{rhc.space.12000}"
         },
         "padding-block-start": {
           "$type": "dimension",
@@ -2066,6 +2128,10 @@
         "padding-inline-start": {
           "$type": "dimension",
           "$value": "{rhc.space.200}"
+        },
+        "row-gap": {
+          "$type": "dimension",
+          "$value": "{rhc.space.100}"
         }
       }
     }
@@ -2362,37 +2428,47 @@
       }
     }
   },
-  "local-components-bwb/bwb-form-edit-markings": {
+  "local-components-bwb/bwb-form": {
     "bwb": {
-      "bwb-form-edit-markings": {
-        "card": {
-          "padding-block-start": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
-          },
-          "padding-inline-end": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
-          },
-          "padding-block-end": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
-          },
-          "padding-inline-start": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
+      "bwb-form": {
+        "base-on-version": {
+          "copy-content": {
+            "min-height": {
+              "$type": "dimension",
+              "$value": "9rem"
+            }
           }
         },
-        "edit-form": {
-          "background-color": {
-            "$type": "color",
-            "$value": "{expert-user.color.surface.secondary}"
-          }
-        },
-        "marking": {
-          "width": {
-            "$type": "dimension",
-            "$value": "{rhc.space.2400}"
+        "edit-markings": {
+          "card": {
+            "padding-block-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.200}"
+            },
+            "padding-inline-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.200}"
+            },
+            "padding-block-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.200}"
+            },
+            "padding-inline-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.200}"
+            }
+          },
+          "edit-form": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{expert-user.color.surface.secondary}"
+            }
+          },
+          "marking": {
+            "width": {
+              "$type": "dimension",
+              "$value": "{rhc.space.2400}"
+            }
           }
         }
       }
@@ -2682,6 +2758,12 @@
             "type": "dropShadow"
           }
         }
+      },
+      "focus": {
+        "outline-color": {
+          "$type": "color",
+          "$value": "{expert-user.color.content.accent}"
+        }
       }
     },
     "nl": {
@@ -2729,7 +2811,7 @@
         "button": {
           "background-color": {
             "$type": "color",
-            "$value": "{rhc.color.bg-document}"
+            "$value": "{expert-user.color.surface.secondary}"
           },
           "active": {
             "background-color": {
@@ -3091,16 +3173,6 @@
           "$value": "1"
         }
       },
-      "form-field-description": {
-        "margin-block-end": {
-          "$type": "dimension",
-          "$value": "{rhc.space.50}"
-        },
-        "margin-block-start": {
-          "$type": "dimension",
-          "$value": "0"
-        }
-      },
       "form-field": {
         "label": {
           "margin-block-end": {
@@ -3115,6 +3187,22 @@
         "margin-block-start": {
           "$type": "dimension",
           "$value": "{rhc.space.50}"
+        }
+      },
+      "form-field-description": {
+        "margin-block-end": {
+          "$type": "dimension",
+          "$value": "{rhc.space.50}"
+        },
+        "margin-block-start": {
+          "$type": "dimension",
+          "$value": "0"
+        }
+      },
+      "form-field-error-message": {
+        "color": {
+          "$type": "color",
+          "$value": "{rhc.color.foreground.negative}"
         }
       },
       "radio-button": {
@@ -3197,13 +3285,13 @@
         "negative": {
           "default": {
             "$type": "color",
-            "$value": "{rhc.color.foreground.negative}"
+            "$value": "{rhc.color.rood.600}"
           }
         },
         "positive": {
           "default": {
             "$type": "color",
-            "$value": "{rhc.color.foreground.positive}"
+            "$value": "{rhc.color.groen.600}"
           }
         }
       },
@@ -3563,7 +3651,7 @@
         "templates/layout-app": "enabled",
         "templates/layout-detail": "enabled",
         "templates/layout-search": "enabled",
-        "local-components-bwb/bwb-form-edit-markings": "enabled",
+        "local-components-bwb/bwb-form": "enabled",
         "local-components-bwb/bwb-object-path": "enabled",
         "local-components-bwb/bwb-regelinggegevens": "enabled",
         "local-components-bwb/bwb-status-tag": "enabled",
