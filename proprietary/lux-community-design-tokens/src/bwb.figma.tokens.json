@@ -1285,17 +1285,8 @@
                 "$value": "transparent"
               },
               "border-color": {
-                "$extensions": {
-                  "studio.tokens": {
-                    "modify": {
-                      "space": "lch",
-                      "type": "darken",
-                      "value": "0.15"
-                    }
-                  }
-                },
                 "$type": "color",
-                "$value": "{rhc.color.cool-grey.500}"
+                "$value": "{rhc.color.border.default}"
               }
             },
             "doing": {
@@ -1322,17 +1313,8 @@
           "connector": {
             "todo": {
               "border-color": {
-                "$extensions": {
-                  "studio.tokens": {
-                    "modify": {
-                      "space": "lch",
-                      "type": "darken",
-                      "value": "0.15"
-                    }
-                  }
-                },
                 "$type": "color",
-                "$value": "{rhc.color.cool-grey.500}"
+                "$value": "{rhc.color.border.default}"
               },
               "border-style": {
                 "$type": "other",
