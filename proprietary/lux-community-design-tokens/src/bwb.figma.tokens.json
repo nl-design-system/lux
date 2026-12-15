@@ -3290,7 +3290,7 @@
         "positive": {
           "default": {
             "$type": "color",
-            "$value": "{rhc.color.foreground.positive}"
+            "$value": "{rhc.color.groen.600}"
           }
         }
       },
