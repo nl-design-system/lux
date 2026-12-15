@@ -8503,7 +8503,7 @@
         "templates/layout-app": "enabled",
         "templates/layout-detail": "enabled",
         "templates/layout-search": "enabled",
-        "local-components-bwb/bwb-form-edit-markings": "enabled",
+        "local-components-bwb/bwb-form": "enabled",
         "local-components-bwb/bwb-object-path": "enabled",
         "local-components-bwb/bwb-regelinggegevens": "enabled",
         "local-components-bwb/bwb-status-tag": "enabled",
@@ -8648,7 +8648,7 @@
       "templates/layout-app",
       "templates/layout-detail",
       "templates/layout-search",
-      "local-components-bwb/bwb-form-edit-markings",
+      "local-components-bwb/bwb-form",
       "local-components-bwb/bwb-object-path",
       "local-components-bwb/bwb-regelinggegevens",
       "local-components-bwb/bwb-revision-overview",
@@ -11086,37 +11086,47 @@
       }
     }
   },
-  "local-components-bwb/bwb-form-edit-markings": {
+  "local-components-bwb/bwb-form": {
     "bwb": {
-      "bwb-form-edit-markings": {
-        "card": {
-          "padding-block-start": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
-          },
-          "padding-inline-end": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
-          },
-          "padding-block-end": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
-          },
-          "padding-inline-start": {
-            "$type": "dimension",
-            "$value": "{rhc.space.200}"
+      "bwb-form": {
+        "base-on-version": {
+          "copy-content": {
+            "min-height": {
+              "$type": "dimension",
+              "$value": "9rem"
+            }
           }
         },
-        "edit-form": {
-          "background-color": {
-            "$type": "color",
-            "$value": "{expert-user.color.surface.secondary}"
-          }
-        },
-        "marking": {
-          "width": {
-            "$type": "dimension",
-            "$value": "{rhc.space.2400}"
+        "edit-markings": {
+          "card": {
+            "padding-block-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.200}"
+            },
+            "padding-inline-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.200}"
+            },
+            "padding-block-end": {
+              "$type": "dimension",
+              "$value": "{rhc.space.200}"
+            },
+            "padding-inline-start": {
+              "$type": "dimension",
+              "$value": "{rhc.space.200}"
+            }
+          },
+          "edit-form": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{expert-user.color.surface.secondary}"
+            }
+          },
+          "marking": {
+            "width": {
+              "$type": "dimension",
+              "$value": "{rhc.space.2400}"
+            }
           }
         }
       }
