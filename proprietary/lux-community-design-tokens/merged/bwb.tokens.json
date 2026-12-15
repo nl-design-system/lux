@@ -10786,6 +10786,10 @@
         "padding-inline-start": {
           "$type": "dimension",
           "$value": "{rhc.space.200}"
+        },
+        "row-gap": {
+          "$type": "dimension",
+          "$value": "{rhc.space.100}"
         }
       }
     }
