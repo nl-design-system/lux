@@ -2240,10 +2240,6 @@
           }
         },
         "view": {
-          "max-height": {
-            "$type": "dimension",
-            "$value": "90vh"
-          },
           "max-width": {
             "$type": "dimension",
             "$value": "960px"
@@ -3177,7 +3173,7 @@
         "label": {
           "margin-block-end": {
             "$type": "dimension",
-            "$value": "0"
+            "$value": "{rhc.space.50}"
           }
         },
         "margin-block-end": {
