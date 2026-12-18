@@ -10904,6 +10904,10 @@
           }
         },
         "wide": {
+          "height": {
+            "$type": "dimension",
+            "$value": "90vh"
+          },
           "width": {
             "$type": "dimension",
             "$value": "90vw"
