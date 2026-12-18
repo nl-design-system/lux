@@ -2240,20 +2240,12 @@
           }
         },
         "view": {
-          "max-height": {
-            "$type": "dimension",
-            "$value": "90vh"
-          },
           "max-width": {
             "$type": "dimension",
             "$value": "960px"
           }
         },
         "wide": {
-          "height": {
-            "$type": "dimension",
-            "$value": "90vh"
-          },
           "width": {
             "$type": "dimension",
             "$value": "90vw"
