@@ -763,6 +763,18 @@
           "$value": "{expert-user.color.border.medium}"
         },
         "horizontal": {
+          "block-size": {
+            "$type": "dimension",
+            "$value": "2px"
+          },
+          "margin-block-end": {
+            "$type": "dimension",
+            "$value": "{rhc.space.400}"
+          },
+          "margin-block-start": {
+            "$type": "dimension",
+            "$value": "{rhc.space.400}"
+          },
           "subtle": {
             "block-size": {
               "$type": "dimension",
