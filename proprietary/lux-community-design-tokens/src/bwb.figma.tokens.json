@@ -758,7 +758,7 @@
   "extra-components/divider": {
     "rhc": {
       "divider": {
-        "background-color": {
+        "line-color": {
           "$type": "color",
           "$value": "{expert-user.color.border.medium}"
         },
