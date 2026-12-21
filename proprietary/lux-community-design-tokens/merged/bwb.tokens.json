@@ -11066,6 +11066,16 @@
         "border-radius": {
           "$type": "dimension",
           "$value": "{rhc.border-radius.lg}"
+        },
+        "row-gap": {
+          "$type": "dimension",
+          "$value": "{rhc.space.400}"
+        },
+        "context-extra": {
+          "margin-block-start": {
+            "$type": "dimension",
+            "$value": "{rhc.space.200}"
+          }
         }
       }
     }
