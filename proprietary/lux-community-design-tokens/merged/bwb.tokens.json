@@ -11920,6 +11920,12 @@
             "$type": "color",
             "$value": "{expert-user.color.content.hover}"
           }
+        },
+        "focus": {
+          "border-width": {
+            "$type": "dimension",
+            "$value": "{rhc.border-width.sm}"
+          }
         }
       },
       "textarea": {
