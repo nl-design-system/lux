@@ -758,11 +758,23 @@
   "extra-components/divider": {
     "rhc": {
       "divider": {
-        "background-color": {
+        "line-color": {
           "$type": "color",
           "$value": "{expert-user.color.border.medium}"
         },
         "horizontal": {
+          "block-size": {
+            "$type": "dimension",
+            "$value": "2px"
+          },
+          "margin-block-end": {
+            "$type": "dimension",
+            "$value": "{rhc.space.400}"
+          },
+          "margin-block-start": {
+            "$type": "dimension",
+            "$value": "{rhc.space.400}"
+          },
           "subtle": {
             "block-size": {
               "$type": "dimension",
@@ -1903,6 +1915,13 @@
             "background-color": {
               "$type": "color",
               "$value": "{expert-user.color.surface.secondary}"
+            },
+            "$description": "Deprecated. Replace -selection with -secondary"
+          },
+          "secondary": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{expert-user.color.surface.secondary}"
             }
           }
         },
@@ -2240,10 +2259,6 @@
           }
         },
         "view": {
-          "max-height": {
-            "$type": "dimension",
-            "$value": "90vh"
-          },
           "max-width": {
             "$type": "dimension",
             "$value": "960px"
@@ -2412,6 +2427,16 @@
         "border-radius": {
           "$type": "dimension",
           "$value": "{rhc.border-radius.lg}"
+        },
+        "row-gap": {
+          "$type": "dimension",
+          "$value": "{rhc.space.400}"
+        },
+        "context-extra": {
+          "margin-block-start": {
+            "$type": "dimension",
+            "$value": "{rhc.space.200}"
+          }
         }
       }
     }
@@ -3177,7 +3202,7 @@
         "label": {
           "margin-block-end": {
             "$type": "dimension",
-            "$value": "0"
+            "$value": "{rhc.space.50}"
           }
         },
         "margin-block-end": {
@@ -3243,6 +3268,12 @@
           "background-color": {
             "$type": "color",
             "$value": "{expert-user.color.content.hover}"
+          }
+        },
+        "focus": {
+          "border-width": {
+            "$type": "dimension",
+            "$value": "{rhc.border-width.sm}"
           }
         }
       },
