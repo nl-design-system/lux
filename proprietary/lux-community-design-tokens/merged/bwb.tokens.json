@@ -10573,6 +10573,13 @@
             "background-color": {
               "$type": "color",
               "$value": "{expert-user.color.surface.secondary}"
+            },
+            "$description": "Deprecated. Replace -selection with -secondary"
+          },
+          "secondary": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{expert-user.color.surface.secondary}"
             }
           }
         },
